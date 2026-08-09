@@ -1,8 +1,0 @@
-[ONLINE] 65.21.82.29:33776 | "ASSAM MC" | 0/20 | "Paper 26.2" | "ASSAM MC" | 86ms
-[ONLINE] 65.21.82.29:29448 | "Unknown" | 0/20 | "Paper 1.21.1" | "" | 89ms
-[ONLINE] 65.21.82.29:41472 | "A Minecraft Server Hosted by ★FreeMcServer.Net★" | 0/20 | "26.2" | "A Minecraft Server Hosted by ★FreeMcServer.Net★" | 88ms
-[ONLINE] 65.21.82.29:39294 | "Unknown" | 0/20 | "Paper 1.21.11" | "" | 88ms
-[ONLINE] 65.21.82.29:33538 | "Unknown" | 0/20 | "Purpur 1.21.11" | "" | 88ms
-[ONLINE] 65.21.82.29:38641 | "Unknown" | 0/20 | "Paper 26.1.2" | "" | 90ms
-[ONLINE] 65.21.82.29:42514 | "Unknown" | 0/20 | "Paper 26.2" | "" | 90ms
-[ONLINE] 65.21.82.29:44795 | "Unknown" | 1/20000 | "Purpur 1.21.1" | "" | 96ms

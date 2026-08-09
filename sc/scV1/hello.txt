@@ -1,1 +1,0 @@
-./masscan 65.21.82.29 -p1-65535 --rate 1000 -oL result.txt
