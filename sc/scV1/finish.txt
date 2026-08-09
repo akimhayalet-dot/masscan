@@ -1,0 +1,28 @@
+[ONLINE] 65.108.39.108:25852 | "A Minecraft Server" | 0/20 | "Paper 1.21.11" | "A Minecraft Server" | 87ms
+[ONLINE] 65.108.39.108:25843 | "Penis" | 0/67 | "1.21.11" | "Penis" | 88ms
+[ONLINE] 65.108.39.108:25943 | "A Minecraft Server" | 0/20 | "26.2" | "A Minecraft Server" | 87ms
+[ONLINE] 65.108.39.108:25892 | "A Minecraft Server" | 0/20 | "Paper 1.21.11" | "A Minecraft Server" | 89ms
+[ONLINE] 65.108.39.108:25763 | "A Minecraft Server" | 1/20 | "1.21.1" | "A Minecraft Server" | 88ms
+[ONLINE] 65.108.39.108:25680 | "A Minecraft Server" | 0/50 | "1.12.2" | "A Minecraft Server" | 88ms
+[ONLINE] 65.108.39.108:25919 | "A Minecraft Server" | 0/20 | "1.21.11" | "A Minecraft Server" | 89ms
+[ONLINE] 65.108.39.108:25816 | "Maxim Valentinovich bay" | 2/10 | "1.7.10" | "Maxim Valentinovich bay" | 88ms
+[ONLINE] 65.108.39.108:25936 | "A Minecraft Server" | 8/100 | "Paper 26.2" | "A Minecraft Server" | 89ms
+[ONLINE] 65.108.39.108:25760 | "Unknown" | 0/20 | "Spigot 26.2" | "" | 89ms
+[ONLINE] 65.108.39.108:25920 | "A Minecraft Server" | 0/20 | "26.1.2" | "A Minecraft Server" | 89ms
+[ONLINE] 65.108.39.108:25672 | "A Minecraft Server" | 0/20 | "Purpur 1.21.11" | "A Minecraft Server" | 89ms
+[ONLINE] 65.108.39.108:25767 | "A Minecraft Server" | 0/2026 | "Paper 1.21.11" | "A Minecraft Server" | 89ms
+[ONLINE] 65.108.39.108:25686 | "Ванильный SMP сервер" | 0/50 | "Paper 1.21.11" | "Ванильный SMP сервер" | 89ms
+[ONLINE] 65.108.39.108:25721 | "A Minecraft Server" | 3/20 | "Paper 26.1.1" | "A Minecraft Server" | 91ms
+[ONLINE] 65.108.39.108:25591 | "A Minecraft Server" | 0/20 | "Purpur 1.20.4" | "A Minecraft Server" | 90ms
+[ONLINE] 65.108.39.108:25589 | "A Minecraft Server" | 0/20 | "1.21.1" | "A Minecraft Server" | 89ms
+[ONLINE] 65.108.39.108:25965 | "A Minecraft Server" | 0/20 | "Paper 26.2" | "A Minecraft Server" | 90ms
+[ONLINE] 65.108.39.108:25891 | "A Minecraft Server" | 0/20 | "Paper 1.21.11" | "A Minecraft Server" | 90ms
+[ONLINE] 65.108.39.108:25993 | "A Minecraft Server" | 0/20 | "1.21.1" | "A Minecraft Server" | 91ms
+[ONLINE] 65.108.39.108:25929 | "Новый IP: mc.67smp.org" | 0/500 | "Velocity 1.7.2-26.2" | "Новый IP: mc.67smp.org" | 93ms
+[ONLINE] 65.108.39.108:25590 | "A Minecraft Server" | 0/20 | "1.21.1" | "A Minecraft Server" | 94ms
+[ONLINE] 65.108.39.108:25729 | "motd=§i§x добро пожаловать на ZYS3" | 3/42 | "1.21.1" | "motd=§i§x добро пожаловать на ZYS3" | 87ms
+[ONLINE] 65.108.39.108:25973 | "Pharmacy forward!" | 0/10 | "Paper 1.14.4" | "Pharmacy forward!" | 89ms
+[ONLINE] 65.108.39.108:25836 | "Unknown" | 0/20 | "Paper 26.2" | "" | 90ms
+[ONLINE] 65.108.39.108:25940 | "GT:New Horizons 2.8.4" | 0/27 | "1.7.10" | "GT:New Horizons 2.8.4" | 92ms
+[ONLINE] 65.108.39.108:25912 | "A Biohazard: Project Genesis Modpack Server!" | 0/10 | "1.20.1" | "A Biohazard: Project Genesis Modpack Server!" | 92ms
+[ONLINE] 65.108.39.108:25862 | "Unknown" | 0/20 | "1.12.2" | "" | 94ms

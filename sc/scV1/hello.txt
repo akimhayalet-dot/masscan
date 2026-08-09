@@ -1,0 +1,18 @@
+./masscan 65.21.82.29 -p1-65535 --rate 1000 -oL result.txt
+
+
+./masscan 65.21.82.29 -p1-65535 --rate 1000 --retries 2 -oL result.txt
+
+FreeMC Server - 65.21.82.29 
+
+gaming4free - 51.89.64.175
+
+ScalaCubeGermany - 5.9.151.141
+
+ScalaCubeFinland - 88.198.230.2
+
+free.joinserver.xyz - 195.201.204.247
+
+x19.joinserver.xyz - 65.21.16.172
+
+x18.joinserver.xyz - 65.108.39.108
